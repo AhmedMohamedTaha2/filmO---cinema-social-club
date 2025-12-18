@@ -17,7 +17,7 @@ import {
 } from "../../Features/Profile/ProfileSlice";
 import { fetchNotificationsThunk } from "../../Features/notifications/NotificationSlice";
 import { openModalWithId } from "../../app/appSlice";
-import FriendSearch from "../../components/Profile/FriendSearch";
+import FriendSearch from "../../Components/Profile/FriendSearch";
 import toast from "react-hot-toast";
 
 function ProfileDashboard() {
