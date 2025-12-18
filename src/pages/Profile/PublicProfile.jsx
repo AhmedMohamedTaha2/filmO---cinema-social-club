@@ -4,7 +4,7 @@ import { useDispatch } from "react-redux";
 import { supabase } from "../../services/supabaseClient";
 import { getImageUrl } from "../../services/tmdb";
 import { fetchMovieDetailThunk, openModalWithId } from "../../app/appSlice";
-import SharedInteractions from "../../components/Profile/SharedInteractions";
+import SharedInteractions from "../../Components/Profile/SharedInteractions";
 import { FaStar, FaFilm } from "react-icons/fa";
 import { motion } from "framer-motion";
 

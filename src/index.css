@@ -1,10 +1,9 @@
+@import "../node_modules/tailwindcss/tailwind.css";
+@import "../node_modules/preline/variants.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import "../node_modules/tailwindcss/tailwind.css";
-
-@import "../node_modules/preline/variants.css";
 
 :root {
   --bg: #fff;
