@@ -1,0 +1,242 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../node_modules/preline/variants.css";
+
+/* Base layout overrides kept minimal; global layout handled in index.css */
+
+/* Utility Classes */
+@layer utilities {
+  .scrollbar-hidden {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Logo Styles */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Animations */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rockImage {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* Animation Applications */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.rocking-image {
+  animation: rockImage 10s ease-out infinite;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #334155;
+  border-radius: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #00a6f4;
+  border-radius: 5px;
+  border: 2px solid #334155;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #008cd1;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #00a6f4 #334155;
+}
+
+/* Loader Animation */
+.banter-loader {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 72px;
+  height: 72px;
+  margin-left: -36px;
+  margin-top: -36px;
+}
+
+.banter-loader__box {
+  float: left;
+  position: relative;
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+}
+
+.banter-loader__box:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: #1e90ff;
+  border-radius: 7px;
+}
+
+.banter-loader__box:nth-child(3n) {
+  margin-right: 0;
+  margin-bottom: 6px;
+}
+
+.banter-loader__box:nth-child(1):before,
+.banter-loader__box:nth-child(4):before {
+  margin-left: 26px;
+}
+
+.banter-loader__box:nth-child(3):before {
+  margin-top: 52px;
+}
+
+.banter-loader__box:last-child {
+  margin-bottom: 0;
+}
+
+/* Loader Box Animations */
+.banter-loader__box:nth-child(1) {
+  animation: moveBox-1 4s infinite;
+}
+.banter-loader__box:nth-child(2) {
+  animation: moveBox-2 4s infinite;
+}
+.banter-loader__box:nth-child(3) {
+  animation: moveBox-3 4s infinite;
+}
+.banter-loader__box:nth-child(4) {
+  animation: moveBox-4 4s infinite;
+}
+.banter-loader__box:nth-child(5) {
+  animation: moveBox-5 4s infinite;
+}
+.banter-loader__box:nth-child(6) {
+  animation: moveBox-6 4s infinite;
+}
+.banter-loader__box:nth-child(7) {
+  animation: moveBox-7 4s infinite;
+}
+.banter-loader__box:nth-child(8) {
+  animation: moveBox-8 4s infinite;
+}
+.banter-loader__box:nth-child(9) {
+  animation: moveBox-9 4s infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .container-fluid {
+    padding: 0.5rem;
+  }
+  .logo {
+    height: 4em;
+    padding: 1em;
+  }
+  .card {
+    padding: 1em;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-fluid {
+    padding: 1rem;
+  }
+  .logo {
+    height: 5em;
+    padding: 1.25em;
+  }
+  .card {
+    padding: 1.5em;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container-fluid {
+    padding: 1.5rem;
+  }
+  .logo {
+    height: 5.5em;
+    padding: 1.4em;
+  }
+  .card {
+    padding: 1.75em;
+  }
+}
+
+@media (max-width: 1280px) {
+  .container-fluid {
+    padding: 2rem;
+  }
+  .logo {
+    height: 6em;
+    padding: 1.5em;
+  }
+  .card {
+    padding: 2em;
+  }
+}
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient var(--animation-duration, 9s) ease infinite;
+}
