@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #020617;
+  --color-surface: #0f172a;
+  --color-border: #1e293b;
+
+  /* Brand colors */
+  --color-primary: #10b981;
+  --color-primary-light: #34d399;
+  --color-neon: #00ffab;
+  --color-glassy-green: rgba(16, 185, 129, 0.1);
+
+  /* Typography colors */
+  --color-heading: #f8fafc;
+  --color-body: #94a3b8;
+  --color-muted: #64748b;
+
+  /* Status and feedback colors */
+  --color-success: #059669;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+  --color-star-active: #facc15;
+  --color-star-inactive: #334155;
+
+  /* Shadows */
+  --shadow-green-glow: 0 0 20px rgba(16, 185, 129, 0.3);
+  --shadow-card: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+
+  /* Background images / Gradients */
+  --background-image-primary-gradient: linear-gradient(
+    to right,
+    #10b981,
+    #3b82f6
+  );
+  --background-image-dark-overlay: linear-gradient(
+    to top,
+    #020617 0%,
+    transparent 100%
+  );
+
+  /* Font Family */
+  --font-family-sans: "Readex Pro", "Inter", sans-serif;
+}
+
+/* تطبيق الخط على كل الصفحة */
+*,
+*::before,
+*::after {
+  font-family: var(--font-family-sans);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
